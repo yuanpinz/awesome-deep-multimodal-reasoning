@@ -177,6 +177,8 @@ Collect the awesome works evolved around reasoning models like O1/R1 in multimod
 
 #### Robotics/Spatial
 
+- Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model [[paper]](https://arxiv.org/abs/2610.32177)
+
 - Scene-R1: Video-Grounded Large Language Models for 3D Scene Reasoning without 3D Annotations [[paper]](https://arxiv.org/abs/2506.17545)
 - VLN-R1: Vision-Language Navigation via Reinforcement Fine-Tuning [[paper]](https://arxiv.org/abs/2506.17221) [[project page]](https://vlnr1.github.io/)
 - EQA-RM: A Generative Embodied Reward Model with Test-time Scaling [[paper]](https://arxiv.org/abs/2506.10389) [[code]](https://github.com/UNITES-Lab/EQA-RM)
